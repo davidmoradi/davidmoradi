@@ -1,9 +1,7 @@
 # Hi, I'm David 👋
 
-Senior full-stack and AI engineer in Vancouver, mostly in TypeScript. I like taking a messy, real-world problem all the way to software people trust.
+Forward Deployed Engineer at [TribalScale](https://www.tribalscale.com) in Vancouver. I work with client teams to turn AI ideas into software people can actually rely on.
 
-- **SalesCloser:** AI sales agents. I built the SMS channel, the CRM integrations and an OAuth server for partner apps.
-- **Machool:** six and a half years on a shipping and logistics platform, including the reconciliation engine that turned messy courier invoices into numbers Finance could trust.
-- **Vela** ([vela.family](https://vela.family)): my own product, a family chief of staff. You talk to it, and it turns family life into events and lists everyone can see.
+About ten years of TypeScript before this, across startups big and small.
 
-[LinkedIn](https://www.linkedin.com/in/david-moradi-dev)
+[LinkedIn](https://www.linkedin.com/in/david-moradi-dev) · [Credly](https://www.credly.com/badges/2b1ac7f6-9cf2-4aea-a87a-6890c06ae67a/public_url)
